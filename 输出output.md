@@ -17,7 +17,7 @@ merdog支持以下的转义字符
 ```c++
 program main
 {
-    std.cout(‘Hello World\n I am Mr. Fang’);
+    std.cout('Hello World\n I am Mr. Fang');
 }.
 ```
 结果：
