@@ -22,3 +22,17 @@ program main
 ```
 结果：
 **Hello World**
+**I am Mr. Fang**
+注意，重复使用print语句不能实现跨行
+
+
+```c++
+program main
+{
+	std.cout(‘Hello World’); 
+	std.cout(‘I am Mr. Fang);
+}.
+```
+结果
+**Hello WorldI am Mr. Fang**
+排版是相当糟糕的，所以我们还需要熟悉一番转移序列
