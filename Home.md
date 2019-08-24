@@ -1,1 +1,4 @@
-Welcome to the Merdog wiki!
+# 入门
+* [输出](https://github.com/HttoHu/Merdog/wiki/%E8%BE%93%E5%87%BAoutput)
+* [定义变量](https://github.com/HttoHu/Merdog/wiki/%E5%AE%9A%E4%B9%89%E5%8F%98%E9%87%8F)
+
